@@ -6,12 +6,12 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
 
       - name: Test docker-compose file config
         run: docker-compose -f ./compose/docker-compose.yml config
 
       - name: Test docker-compose run action
-        uses: isbang/compose-action@v0.1.1
+        uses: isbang/compose-action@8df5a465825a807c86520a4d86207471b512d249 # v0.1.1
         with:
           compose-file: ./compose/docker-compose.yml
